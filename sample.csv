@@ -1,0 +1,98 @@
+﻿Name,Blocked by,Blocking,Date,Note,Tags,Urgency
+v1.1.6 (v1.2.0 pre 2509),,,"July 19, 2026 → September 25, 2026",,μEDP,Deprecated
+Topic negotiation response,Topic selection (https://app.notion.com/p/Topic-selection-3e7c6b8ae1f58060bee2e1080a503ea2?pvs=21),,"September 26, 2026 → September 30, 2026",,CE201,Deprecated
+Topic specification design,,,"September 26, 2026 → October 5, 2026",,CE201,Deprecated
+Topic selection,,Topic negotiation response (https://app.notion.com/p/Topic-negotiation-response-3e7c6b8ae1f58087ac6fdcbc3b81b28c?pvs=21),"September 23, 2026 → September 25, 2026",,CE224,Deprecated
+CE437 CAN-FD review,,,"October 6, 2026 → October 8, 2026",,CE437,Deprecated
+v.1.1.7 - taskalloc for contrib,,,"September 27, 2026 → September 28, 2026",,μEDP,Deprecated
+v1.1.7 - review notes from GG-Keep,,,"September 27, 2026 → October 1, 2026",,μEDP,Deprecated
+AI pipeline generation & review,,Phase 0 AI pipeline generation (https://app.notion.com/p/Phase-0-AI-pipeline-generation-3f4c6b8ae1f580ce878dcae080afb699?pvs=21),"September 29, 2026 → October 6, 2026",,CE201,Deprecated
+Implement sample LTSpice simulation circuit for X3mul effect,,Bring simulation circuit into schematic (https://app.notion.com/p/Bring-simulation-circuit-into-schematic-3f4c6b8ae1f5803eae3df19fda882c9c?pvs=21),"October 5, 2026 → October 7, 2026",,CE201,Deprecated
+CE437 Finish Lab 1,,,"October 5, 2026 → October 16, 2026",Lab 1 is under reviewed by mentor for extra requirement so no need to finish,CE437,Deprecated
+Bring simulation circuit into schematic,Implement sample LTSpice simulation circuit for X3mul effect (https://app.notion.com/p/Implement-sample-LTSpice-simulation-circuit-for-X3mul-effect-3f0c6b8ae1f580249359e4e2f5ca08c8?pvs=21),Convert schematic into clean external PCB board (https://app.notion.com/p/Convert-schematic-into-clean-external-PCB-board-3f5c6b8ae1f580ea9194e3975db682b5?pvs=21),10-Oct-26,,CE201,Deprecated
+Lab 2 completion,Lab 2 preparation (https://app.notion.com/p/Lab-2-preparation-3f4c6b8ae1f5809f98d8e4f940a8a06e?pvs=21),Lab 2 knowledge review (https://app.notion.com/p/Lab-2-knowledge-review-3f6c6b8ae1f580569648e7ab40cba89d?pvs=21),"October 10, 2026 → October 12, 2026",,CE124,Deprecated
+Phase 0 AI pipeline generation,AI pipeline generation & review (https://app.notion.com/p/AI-pipeline-generation-review-3eac6b8ae1f580e4b8a8fc9530372a1c?pvs=21),,"October 6, 2026 → October 11, 2026",,CE201,Deprecated
+Lab 1 completion - Minh,,,"October 9, 2026 → October 12, 2026",,CE224,Deprecated
+v1.1.7 - PSE implementation,,"v1.1.7 - BST task (https://app.notion.com/p/v1-1-7-BST-task-3f4c6b8ae1f580bb965ad537d2537248?pvs=21), v1.1.6-bf3 - add FCR raise on bf2 fix (https://app.notion.com/p/v1-1-6-bf3-add-FCR-raise-on-bf2-fix-3f6c6b8ae1f580aea158c8b8132aab8e?pvs=21), v1.1.7 - review PSE implementation (https://app.notion.com/p/v1-1-7-review-PSE-implementation-3f6c6b8ae1f5808f96acfc3dc1b32074?pvs=21)",10-Oct-26,,μEDP,Deprecated
+v1.1.7 - BST task,v1.1.7 - PSE implementation (https://app.notion.com/p/v1-1-7-PSE-implementation-3f4c6b8ae1f580deab02e4a28781440f?pvs=21),,"October 29, 2026 → November 8, 2026",,μEDP,Deprecated
+Review knowledge for Diode chapter,,,"October 17, 2026 → October 23, 2026",,CE124,Critical
+Add content for Chapter 3,,,"October 17, 2026 → October 21, 2026",,CE502,Move
+Lab 2 preparation,,Lab 2 completion (https://app.notion.com/p/Lab-2-completion-3f4c6b8ae1f580f1a04ed46588b32d11?pvs=21),9-Oct-26,,CE124,Deprecated
+Update bugfix for v1.1,,,"October 9, 2026 → October 13, 2026",,lib-sysst8,Deprecated
+Convert schematic into clean external PCB board,Bring simulation circuit into schematic (https://app.notion.com/p/Bring-simulation-circuit-into-schematic-3f4c6b8ae1f5803eae3df19fda882c9c?pvs=21),,"October 21, 2026 → October 25, 2026",,CE201,Deprecated
+v1.1.6-bf3 - add FCR raise on bf2 fix,v1.1.7 - PSE implementation (https://app.notion.com/p/v1-1-7-PSE-implementation-3f4c6b8ae1f580deab02e4a28781440f?pvs=21),,"October 12, 2026 → October 13, 2026",,μEDP,Deprecated
+v1.1.6-bf3 - add FCR on sources/common,,v1.1.6-bf3 - review sources/common to add FCR-independent fault check  (https://app.notion.com/p/v1-1-6-bf3-review-sources-common-to-add-FCR-independent-fault-check-3f8c6b8ae1f580e4bdbbc964570df898?pvs=21),"October 14, 2026 → October 18, 2026",,μEDP,Deprecated
+v1.1.7 - review PSE implementation,v1.1.7 - PSE implementation (https://app.notion.com/p/v1-1-7-PSE-implementation-3f4c6b8ae1f580deab02e4a28781440f?pvs=21),v1.1.7 - add arch docs for PSE (https://app.notion.com/p/v1-1-7-add-arch-docs-for-PSE-3f6c6b8ae1f5804c8da6f71c8ec5660c?pvs=21),13-Oct-26,Move to 3rd LV due to ≥ 7 CRT/URG tasks,μEDP,Deprecated
+v1.1.7 - add arch docs for PSE,v1.1.7 - review PSE implementation (https://app.notion.com/p/v1-1-7-review-PSE-implementation-3f6c6b8ae1f5808f96acfc3dc1b32074?pvs=21),,"October 31, 2026 → November 2, 2026",,μEDP,Deprecated
+Add sample API for uutobj H723,,Create skeleton for lstaxizer (https://app.notion.com/p/Create-skeleton-for-lstaxizer-3f8c6b8ae1f5806aa1b5d8aaaadfb9cd?pvs=21),"October 13, 2026 → October 14, 2026",,CE201,Deprecated
+Lab 2 knowledge review,Lab 2 completion (https://app.notion.com/p/Lab-2-completion-3f4c6b8ae1f580f1a04ed46588b32d11?pvs=21),,"October 12, 2026 → October 15, 2026",,CE124,Deprecated
+M1 documentation submit,,,"October 14, 2026 → October 19, 2026","Already has documents for this, just review for extra detail",CE201,Deprecated
+Visit Mentor for 3 time sign,,,"October 26, 2026 → October 27, 2026",Confirmation from GVHD that at the end term will collect all,CE502,Deprecated
+v1.1.6-bf3 - review sources/common to add FCR-independent fault check ,v1.1.6-bf3 - add FCR on sources/common (https://app.notion.com/p/v1-1-6-bf3-add-FCR-on-sources-common-3f6c6b8ae1f58017ab15cdfd26084e2f?pvs=21),,"October 17, 2026 → October 21, 2026",,μEDP,Deprecated
+Create skeleton for lstaxizer,Add sample API for uutobj H723 (https://app.notion.com/p/Add-sample-API-for-uutobj-H723-3f6c6b8ae1f5806d912ef1d93b487221?pvs=21),,"November 4, 2026 → November 5, 2026",,CE201,Deprecated
+idea - add starvation solving for multiple high-prio,,,"October 20, 2026 → October 23, 2026",,μEDP,Lay
+v1.1.6-bf3 - Move static peripheral object at PAL into unified struct,,,"October 16, 2026 → October 21, 2026",,μEDP,Deprecated
+Lab 3 preparation,,,"October 19, 2026 → October 23, 2026",,CE124,Deprecated
+Review Lab 1 requirement for completion,,,"October 15, 2026 → October 19, 2026",,CE224,Deprecated
+Review Lab 2 requiremnet for planning,,,"October 16, 2026 → October 20, 2026",Minh has done this,CE224,Deprecated
+Build up I2S API for BST task,,,"October 20, 2026 → October 24, 2026",,CE201,Deprecated
+CE201 - M1,,,"October 18, 2026 → October 19, 2026",,Dead Point,N/A
+CE124 - LAB 2,,,"October 15, 2026 → October 16, 2026",,Dead Point,N/A
+CE224 - GRP LAB 1,,,"October 28, 2026 → October 29, 2026",,Dead Point,N/A
+CE201 - M0,,,"October 4, 2026 → October 5, 2026",,Dead Point,N/A
+CE201 - M2,,,"November 9, 2026 → November 10, 2026",,Dead Point,N/A
+CE201 - M3,,,"November 29, 2026 → November 30, 2026",,Dead Point,N/A
+CE201 - M4,,,"December 13, 2026 → December 14, 2026",,Dead Point,N/A
+CE201 - M5,,,"December 27, 2026 → December 28, 2026",,Dead Point,N/A
+Ask Hieu / Tri for 3 time sign,,,"October 15, 2026 → October 16, 2026",,CE502,Deprecated
+CE502 - 1st sign,,,"October 26, 2026 → October 27, 2026",,Dead Point,N/A
+CE124 - LAB 3 1st,,,"October 22, 2026 → October 23, 2026",,Dead Point,N/A
+Print documents for signing,,,19-Oct-26,,CE502,Deprecated
+Add consideration for TIM module,,,"October 19, 2026 → October 23, 2026",Used,lib-sysst8,Deprecated
+Order hardware for testbench No.1,,,"October 26, 2026 → October 30, 2026","Has updated with temporal, need to add M2",CE201,Deprecated
+Review documents using AI for M1 submission,,,"October 16, 2026 → October 20, 2026",,CE201,Deprecated
+CMSIS-NN in touch for using,,,"November 4, 2026 → November 5, 2026",,CE201,Deprecated
+CE224 - MT RP,,,"October 28, 2026 → October 29, 2026",,Dead Point,N/A
+Add note for BJT,,,"October 22, 2026 → October 23, 2026",,CE124,Critical
+Add note for diode,,,15-Oct-26,,CE124,Deprecated
+Add note for Transitors chapter,,,"October 19, 2026 → October 23, 2026",CE124 Cross-Platform (https://app.notion.com/p/CE124-Cross-Platform-3fac6b8ae1f580559f7fcee4d1ce1d10?pvs=21) ,CE124,Move
+Criteria selection,,,"October 17, 2026 → October 19, 2026","M1_SUB - Criteria / Reference Comparison kèm CE201 Rule , Literature Review cần được xem lại",CE201,Deprecated
+Update to v1.2 for msgq implementation and document update,,,19-Oct-26,Done in same day,lib-sysst8,Deprecated
+v1.1.7 - apply bugfix to PSE implementation,,,19-Oct-26,,μEDP,Deprecated
+CE124 - LAB 3 2nd,,,"November 12, 2026 → November 13, 2026",,Dead Point,N/A
+Order hardware for testbench No.2,,,"November 2, 2026 → November 7, 2026","Need to add M2 bullet, plain segment cylant",CE201,Deprecated
+Lab 1 submit,,,30-Oct-26,,CE224,Deprecated
+v1.1.6-bf4 - update bugfix v2 for PSE against testset review and defect found,,,30-Oct-26,,μEDP,Deprecated
+v1.1.7 - Configure kconfigspec and pycdscriptor for psetbl,,,2-Nov-26,,μEDP,Deprecated
+v1.1.7 - update keyword for PSE YAML ,,,2-Nov-26,,μEDP,Deprecated
+v1.1.7 - update pydantic model for PSE,,,2-Nov-26,,μEDP,Deprecated
+v1.1.7 - add testobj-v1/2 for BST task,,,"October 31, 2026 → November 2, 2026",,μEDP,Deprecated
+v1.1.7 - add logic processing for lukupmodel and modelcvert of PSE,,,2-Nov-26,,μEDP,Deprecated
+v1.1.7 - integrate PSE feature into kre8 pipeline,,,2-Nov-26,,μEDP,Deprecated
+Add hardware timer prototype,,,2-Nov-26,,lib-sysst8,Deprecated
+Update bugfix for FSM/FCR,,,2-Nov-26,,lib-sysst8,Deprecated
+Update CMake for soft setting of debug,,,2-Nov-26,,lib-sysst8,Deprecated
+Lab 2 submit,,,12-Nov-26,,CE224,Deprecated
+CE224 - GRP LAB 2,,,"November 11, 2026 → November 12, 2026",,Dead Point,N/A
+v1.1.7 - BST config for testobj-v1,,,"November 2, 2026 → November 5, 2026",,μEDP,Deprecated
+Order PCB manufacture,,,"November 3, 2026 → November 4, 2026",,CE201,Deprecated
+v1.1.7 - update branch rules for version control model,,,6-Nov-26,,μEDP,Deprecated
+"v1.1.7 - add a detailed pull request template for improved contributions
+",,,6-Nov-26,,μEDP,Deprecated
+"v1.1.7 - update FCR error codes and integration points in architecture documentation
+",,,6-Nov-26,,μEDP,Deprecated
+"v1.1.7 - update PLTF architecture documentation to reflect changes in task and signal ID generation, and pipeline integration
+",,,6-Nov-26,,μEDP,Deprecated
+v1.1.7 - update message handling and pub-sub engine details in user manual,,,6-Nov-26,,μEDP,Deprecated
+v1.1.7 - testobj-v2 run,,,"November 6, 2026 → November 7, 2026",,μEDP,Deprecated
+v1.1.7 - release,,,7-Nov-26,,μEDP,Deprecated
+Setup testbench for sample running,,,"November 9, 2026 → November 10, 2026",,CE201,Deprecated
+Implement sample appscript for I2S data recording and copy to SD card or UART transmitting,,,"November 11, 2026 → November 13, 2026",,CE201,Deprecated
+Collect M4 and M3 screw to fix the testbench,,,11-Nov-26,,CE201,Deprecated
+Rv1.1.8-i0 - review new feature with adding testobj-v3,,,13-Nov-26,,μEDP,Deprecated
+MFCC lib kre8,,,13-Nov-26,,CE201,Deprecated
+Rv1.1.8-i0 - complete tezcal-v0 for sample,,,"November 13, 2026 → November 14, 2026",,μEDP,Deprecated
+Rv1.1.8-i0 - review new policy for submodulize,,,21-Nov-26,,μEDP,Move
+Buy capacitor for soldering,,,"November 22, 2026 → November 23, 2026",,CE224,Urgent
+Build firmware with framework,,,23-Nov-26,,CE224,Urgent
+CE224 - FN,,,25-Nov-26,,Dead Point,N/A
